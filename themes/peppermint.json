@@ -86,8 +86,6 @@
         "icon.placeholder": "#535353",
         "icon.accent": "#449fd0",
 
-        "status_bar.background": "#0a0a0a",
-
         "elevated_surface.background": "#0a0a0a",
         "background.appearance": "opaque",
 
