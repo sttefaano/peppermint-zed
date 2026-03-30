@@ -12,7 +12,7 @@ This theme is inspired by the original [Peppermint theme](https://ghostty.org/do
 
 1. Open Zed
 2. Open the Command Palette (`Cmd-Shift-P` / `Ctrl-Shift-P`)
-3. Run `zed: extensions`
+3. Type `zed: extensions`
 4. Search for "Peppermint" and install it
 
 ### Manual Installation
